@@ -23,22 +23,28 @@ const id = parseInt(params.get("id"));
 const property = properties.find(p => p.id === id);
 const imageFolder = property.img_folder || property.img_principale.substring(0, property.img_principale.lastIndexOf('/') + 1);
 const documentFolder = property.doc_folder || property.img_folder?.replace('/img/', '/pdf/');
+const baseUrl = window.location.href.includes('/property.html')
+  ? window.location.href.substring(0, window.location.href.lastIndexOf('/') + 1)
+  : '';
 const galleryHtml = property.images.map(imageName => `
     <div class="col-md-4 mb-3 property-photo"><img src="${imageFolder}${imageName}" class="img-fluid rounded"></div>
   `).join('');
 const documents = Array.isArray(property.documents) ? property.documents : [];
 const documentsHtml = documents.length > 0
-  ? documents.map(documentName => `
-      <div class="property-document">
-        <div>
-          <div class="document-name">${documentName}</div>
-          <div class="document-meta">Document à télécharger</div>
+  ? documents.map(documentName => {
+      const documentUrl = `${baseUrl}${documentFolder.replace(/^\.\//, '')}${documentName}`;
+      return `
+        <div class="property-document">
+          <div>
+            <div class="document-name">${documentName}</div>
+            <div class="document-meta">Document à télécharger</div>
+          </div>
+          <a href="${documentUrl}" class="btn btn-outline-primary btn-sm" download>
+            Télécharger
+          </a>
         </div>
-        <a href="${documentFolder}${documentName}" class="btn btn-outline-primary btn-sm" download>
-          Télécharger
-        </a>
-      </div>
-    `).join('')
+      `;
+    }).join('')
   : '<p class="text-muted mb-0">Aucun document disponible pour le moment.</p>';
 
 document.getElementById("propertyDetail").innerHTML = `
