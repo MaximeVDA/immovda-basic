@@ -133,7 +133,7 @@ const properties = [
         "250-252-rue-bollinckx-09.webp"
     ],
     documents: [
-        "4. Brochure plusiers pages.pdf"
+        "brochure_250_rue_bollinckx.pdf"
     ],
     doc_folder: "./pdf/250-252-rue-bollinckx/",
     location: "Rue Bollinckx 252, 1070 Drogenbos"

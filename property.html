@@ -22,11 +22,20 @@ const id = parseInt(params.get("id"));
 
 const property = properties.find(p => p.id === id);
 const imageFolder = property.img_folder || property.img_principale.substring(0, property.img_principale.lastIndexOf('/') + 1);
-const documentFolder = property.doc_folder || property.img_folder?.replace('/img/', '/pdf/');
+const fallbackDocumentsByPropertyId = {
+  5: {
+    documents: ['4. Brochure plusiers pages.pdf'],
+    doc_folder: './pdf/250-252-rue-bollinckx/'
+  }
+};
+const fallbackData = fallbackDocumentsByPropertyId[property.id] || {};
+const documentFolder = property.doc_folder || fallbackData.doc_folder || property.img_folder?.replace('/img/', '/pdf/');
 const galleryHtml = property.images.map(imageName => `
     <div class="col-md-4 mb-3 property-photo"><img src="${imageFolder}${imageName}" class="img-fluid rounded"></div>
   `).join('');
-const documents = property.documents || [];
+const documents = Array.isArray(property.documents)
+  ? property.documents
+  : (fallbackData.documents || []);
 const documentsHtml = documents.length > 0
   ? documents.map(documentName => `
       <div class="property-document">
@@ -34,7 +43,7 @@ const documentsHtml = documents.length > 0
           <div class="document-name">${documentName}</div>
           <div class="document-meta">Document à télécharger</div>
         </div>
-        <a href="${documentFolder}${documentName}" class="btn btn-outline-primary btn-sm" download>
+        <a href="${documentFolder}${encodeURIComponent(documentName)}" class="btn btn-outline-primary btn-sm" download>
           Télécharger
         </a>
       </div>
