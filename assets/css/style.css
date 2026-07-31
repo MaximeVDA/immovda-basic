@@ -194,6 +194,27 @@ body {
   row-gap: 1.5rem;
 }
 
+.property-document {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #f8fbff;
+}
+
+.property-document .document-name {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.property-document .document-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 @media (max-width: 768px) {
   .hero {
     padding: 70px 18px;
