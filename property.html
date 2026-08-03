@@ -83,7 +83,11 @@ document.getElementById('og-description').setAttribute('content', pageDescriptio
 document.getElementById('og-url').setAttribute('content', pageUrl);
 document.getElementById('twitter-title').setAttribute('content', pageTitle);
 document.getElementById('twitter-description').setAttribute('content', pageDescription);
-document.getElementById('propertyDetail').insertAdjacentHTML('beforebegin', `<script type="application/ld+json">${JSON.stringify(propertySchema)}</script>`);
+const schemaScript = document.createElement('script');
+schemaScript.type = 'application/ld+json';
+schemaScript.textContent = JSON.stringify(propertySchema);
+document.head.appendChild(schemaScript);
+
 const documents = Array.isArray(property.documents) ? property.documents : [];
 const documentsHtml = documents.length > 0
   ? documents.map(documentName => {

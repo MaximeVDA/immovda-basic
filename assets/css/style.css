@@ -192,8 +192,17 @@ body {
 
 #propertyDetail p,
 #propertyDetail iframe {
-  margin-bottom: 1.8rem;
+  margin-bottom: 1.2rem;
   color: var(--muted);
+}
+
+#propertyDetail .property-section p {
+  margin-bottom: 0;
+  color: var(--text);
+}
+
+#propertyDetail .property-section .text-muted {
+  color: var(--muted) !important;
 }
 
 #propertyDetail .row {
