@@ -11,7 +11,11 @@
 
 <nav class="navbar navbar-dark px-3">
   <a href="index.html" class="navbar-brand d-flex align-items-center">
-    <span class="brand-mark me-2"></span>
+    <span class="brand-mark me-2" aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <path d="M11.3 2.3a1 1 0 0 1 1.4 0l8 8A1 1 0 0 1 20 11h-1v8a1 1 0 0 1-1 1h-4v-6H10v6H6a1 1 0 0 1-1-1v-8H4a1 1 0 0 1-.7-1.7l8-8Z"/>
+      </svg>
+    </span>
     ImmoVda
   </a>
 </nav>
@@ -22,6 +26,28 @@
 </header>
 
 <div class="container my-5">
+  <div class="home-contact-card card mb-4">
+    <div class="row g-3 align-items-center">
+      <div class="col-md-8">
+        <h2 class="h4 mb-2">Contact</h2>
+        <p class="mb-0 text-muted">Pour toute demande ou renseignement, vous pouvez joindre l’un des contacts ci-dessous.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="home-contact-list">
+          <div class="home-contact-item">
+            <strong>Philippe Vanden Abeelen</strong>
+            <div>0471 44 72 87</div>
+            <div>0475 60 79 25</div>
+          </div>
+          <div class="home-contact-item">
+            <strong>Michel Vanden Abeelen</strong>
+            <div>0476 44 99 25</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="row align-items-stretch" id="propertyGrid"></div>
 </div>
 

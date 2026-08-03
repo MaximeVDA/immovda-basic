@@ -2,7 +2,7 @@ const properties = [
   {
     id: 1,
     title: "Appartement",
-    is_active: true,
+    is_active: false,
     description:
         "Superbe appartement lumineux au 2ème étage, idéalement situé dans un quartier animé proche des institutions UE et du parc Léopold.\n" +
         "Transports, commerces et cafés à deux pas pour un quotidien pratique et agréable.\n" +
@@ -49,7 +49,7 @@ const properties = [
   {
     id: 3,
     title: "Bureaux avec module de 10 chambres",
-    is_active: true,
+    is_active: false,
     description:
         "Bureaux haut de gamme de 360 m², conçus pour une utilisation professionnelle efficace et modulable.\n" +
         "Deux plateaux de 180 m² offrent de grands espaces de travail et un plateau sanitaire/douches séparé.\n" +
@@ -83,7 +83,7 @@ const properties = [
   {
     id: 4,
     title: "Maison et/ou bureau (à l’avant)",
-    is_active: true,
+    is_active: false,
     description:
         "Propriété polyvalente de 650 m² offrant un usage commercial en façade et un espace logistico-administratif à l’arrière.\n" +
         "Deux portes sectionnelles et une cour intérieure sécurisée pour un accès fluide.\n" +

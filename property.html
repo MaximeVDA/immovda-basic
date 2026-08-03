@@ -63,12 +63,14 @@ document.getElementById("propertyDetail").innerHTML = `
     <p>${property.description}</p>
   </div>
 
+  ${documents.length > 0 ? `
   <div class="property-section">
     <h3>Documents</h3>
     <div class="d-flex flex-column gap-3">
       ${documentsHtml}
     </div>
   </div>
+  ` : ''}
 
   <div class="property-section">
     <h3>Localisation</h3>
@@ -79,6 +81,21 @@ document.getElementById("propertyDetail").innerHTML = `
         frameborder="0"
         src="https://www.google.com/maps?q=${encodeURIComponent(property.location)}&output=embed">
       </iframe>
+    </div>
+  </div>
+
+  <div class="property-section">
+    <h3>Contact</h3>
+    <div class="property-contact-list">
+      <div class="property-contact-item">
+        <strong>Philippe Vanden Abeelen</strong>
+        <div>0471 44 72 87</div>
+        <div>0475 60 79 25</div>
+      </div>
+      <div class="property-contact-item">
+        <strong>Michel Vanden Abeelen</strong>
+        <div>0476 44 99 25</div>
+      </div>
     </div>
   </div>
 

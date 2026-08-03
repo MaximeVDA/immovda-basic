@@ -31,12 +31,18 @@ body {
 }
 
 .brand-mark {
-  display: inline-block;
-  width: 14px;
-  height: 14px;
-  border-radius: 4px;
-  background: linear-gradient(135deg, #34d2ff 0%, #1d7fff 100%);
-  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #34d2ff;
+  margin-right: 0.4rem;
+}
+
+.brand-mark svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.18));
 }
 
 .hero {
@@ -213,6 +219,58 @@ body {
 .property-document .document-meta {
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.home-contact-card {
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #f5f9ff 100%);
+  box-shadow: 0 14px 34px rgba(15, 33, 71, 0.08);
+  padding: 1.1rem 1.2rem;
+}
+
+.home-contact-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.home-contact-item {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.home-contact-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+}
+
+.home-contact-item div {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.property-contact-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.property-contact-item {
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #f8fbff;
+}
+
+.property-contact-item strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+}
+
+.property-contact-item div {
+  color: var(--muted);
 }
 
 @media (max-width: 768px) {
