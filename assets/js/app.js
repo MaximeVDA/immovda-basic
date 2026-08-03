@@ -162,7 +162,7 @@ properties.filter(p => p.is_active).forEach(p => {
   grid.innerHTML += `
     <div class="col-md-4 mb-4">
       <div class="card shadow-sm property-card h-100">
-        <img src="${p.img_folder}${p.img_principale}" class="card-img-top">
+        <img src="${p.img_folder}${p.img_principale}" class="card-img-top" alt="${p.title} à ${p.location}" loading="lazy">
         <div class="card-body d-flex flex-column justify-content-between">
           <div>
             <h5>${p.title}</h5>
