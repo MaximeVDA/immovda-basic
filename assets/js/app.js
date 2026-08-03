@@ -83,14 +83,14 @@ const properties = [
   {
     id: 4,
     title: "Maison et/ou bureau (à l’avant)",
-    is_active: false,
+    is_active: true,
     description:
         "Propriété polyvalente de 650 m² offrant un usage commercial en façade et un espace logistico-administratif à l’arrière.\n" +
         "Deux portes sectionnelles et une cour intérieure sécurisée pour un accès fluide.\n" +
         "Grande zone arrière aménageable en entrepôt, salle de réunion ou stockage.\n" +
         "Un emplacement stratégique pour une activité mixte bureau/stockage.\n" +
-        "2800 €/mois + taxes précompte immobilier\n",
-    price: "2800 €/mois",
+        "3400 €/mois + taxes précompte immobilier\n",
+    price: "3400 €/mois",
     img_principale: "237-rue-de-moorslede-01.webp",
     img_folder: "./img/237-rue-de-moorslede/",
     images: [
