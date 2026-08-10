@@ -2,7 +2,7 @@ const properties = [
   {
     id: 1,
     title: "Appartement",
-    is_active: false,
+    is_active: true,
     description:
         "Superbe appartement lumineux au 2ème étage, idéalement situé dans un quartier animé proche des institutions UE et du parc Léopold.\n" +
         "Transports, commerces et cafés à deux pas pour un quotidien pratique et agréable.\n" +
@@ -13,7 +13,13 @@ const properties = [
     img_folder: "./img/11-rue-wiertz/",
     images: [
         "11-rue-wiertz-00.webp",
-        "11-rue-wiertz-01.webp"
+        "11-rue-wiertz-01.webp",
+        "11-rue-wiertz-bureau_00001.jpg",
+        "11-rue-wiertz-bureau_00002.jpg",
+        "11-rue-wiertz-bureau_00003.jpg",
+        "11-rue-wiertz-bureau_00004.jpg",
+        "11-rue-wiertz-bureau_00005.jpg",
+        "11-rue-wiertz-bureau_00006.jpg"
     ],
     location: "Rue Wiertz 11, 1050 Ixelles"
   },
@@ -83,7 +89,7 @@ const properties = [
   {
     id: 4,
     title: "Maison et/ou bureau (à l’avant)",
-    is_active: true,
+    is_active: false,
     description:
         "Propriété polyvalente de 650 m² offrant un usage commercial en façade et un espace logistico-administratif à l’arrière.\n" +
         "Deux portes sectionnelles et une cour intérieure sécurisée pour un accès fluide.\n" +
